@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "accountAssociation": {
+    "header": "SIGNATURE_HEADER_FROM_WARPCAST",
+    "payload": "SIGNATURE_PAYLOAD_FROM_WARPCAST",
+    "signature": "SIGNATURE_FROM_WARPCAST"
+  },
+  "miniapp": {
+    "name": "spin to win",
+    "iconUrl": "../logo.png",
+    "splashImageUrl": "../splash.png",
+    "homeUrl": "https://yourdomain.com"
+  }
+}
